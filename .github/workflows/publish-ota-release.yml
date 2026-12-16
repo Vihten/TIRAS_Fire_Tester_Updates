@@ -52,6 +52,11 @@ jobs:
           else
             release_flags=(--latest)
           fi
-          gh release create "${release_tag}" "${asset_dir}"/*.bin "${checksums}" \
+          # The SPIFFS portal files (web-*) ride along when the release has them.
+          web_assets=()
+          for web_asset in "${asset_dir}"/web-*; do
+            if [[ -e "${web_asset}" ]]; then web_assets+=("${web_asset}"); fi
+          done
+          gh release create "${release_tag}" "${asset_dir}"/*.bin "${web_assets[@]}" "${checksums}" \
             --repo "${GITHUB_REPOSITORY}" --target "${GITHUB_SHA}" \
             "${release_flags[@]}" --title "${release_name}" --notes "${release_notes}"
