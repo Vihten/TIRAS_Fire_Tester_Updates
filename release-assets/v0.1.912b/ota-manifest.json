@@ -1,0 +1,155 @@
+{
+    "release": {
+        "components": [
+            "fireTester"
+        ],
+        "tag": "v0.1.912b",
+        "name": "Fire Tester firmware 0.1.912b"
+    },
+    "notes": "Beta 0.1.912b. Disconnect reliably lets the phone go; reconnect with a search in the Bluetooth menu. The notification curtain, pop-ups, settings and the charging screen run smoother. Holding the joystick scrolls calmly on every screen, one item per press, and stops at the end. A fully charged tester on the cable no longer shows a false high-current error. The tester keeps a Bluetooth link journal for service.",
+    "version": "0.1.912b",
+    "tag": "v0.1.912b",
+    "releaseName": "Fire Tester 0.1.912b",
+    "assetName": "firmware-0.1.912b.bin",
+    "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/firmware-0.1.912b.bin",
+    "sizeBytes": 3625888,
+    "sha256": "e64488d02816d0e118c68b7e6fb5fdbf22ae12f0c5303c1de6fc3a2b1c6bfa1a",
+    "flashPlan": [
+        {
+            "offset": "0x0",
+            "sizeBytes": 15104,
+            "sha256": "2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363",
+            "assetName": "bootloader.bin",
+            "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/bootloader.bin"
+        },
+        {
+            "offset": "0x8000",
+            "sizeBytes": 3072,
+            "sha256": "d66746c0bc89f78e930d683fc83e5b2b7d8f37c5d63128d3b2c5e4788807bc3c",
+            "assetName": "partitions.bin",
+            "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/partitions.bin"
+        },
+        {
+            "offset": "0x2E000",
+            "sizeBytes": 8192,
+            "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+            "assetName": "boot_app0.bin",
+            "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/boot_app0.bin"
+        },
+        {
+            "offset": "0x30000",
+            "sizeBytes": 3625888,
+            "sha256": "e64488d02816d0e118c68b7e6fb5fdbf22ae12f0c5303c1de6fc3a2b1c6bfa1a",
+            "assetName": "firmware-0.1.912b.bin",
+            "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/firmware-0.1.912b.bin"
+        },
+        {
+            "offset": "0xC90000",
+            "sizeBytes": 3538944,
+            "sha256": "6cab9f4fa7a78914ccb7568fd33fb51259ae940f93a4bb31b74499018fd6b0e4",
+            "assetName": "spiffs.bin",
+            "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/spiffs.bin"
+        }
+    ],
+    "webBundle": {
+        "web-index.html": {
+            "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/web-index.html",
+            "sha256": "b4a29958a8da005e77d82f8c3c83abfb13958dcfad17c8fbd6c471818822492a",
+            "sizeBytes": 2052
+        },
+        "web-styles.css": {
+            "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/web-styles.css",
+            "sha256": "f63f3bd205295c02fa1a0c572d553dacfeae07b73c02c0ea65b1521877addba9",
+            "sizeBytes": 52416
+        },
+        "web-app.js": {
+            "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/web-app.js",
+            "sha256": "4d222fef0636ee12847943e4d4ece0a25fe1011a8eca27bc7927f7d463832abe",
+            "sizeBytes": 50943
+        },
+        "web-qr.js.gz": {
+            "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/web-qr.js.gz",
+            "sha256": "5e9b88d29f1c6379fa9b20ab9e6661657175443a7c9705db7eca35c2c074f710",
+            "sizeBytes": 57393
+        }
+    },
+    "migration": {
+        "id": "beta-renumber-20261006",
+        "target": "0.1.912b",
+        "legacyVersions": [
+            "0.1.496"
+        ]
+    },
+    "channels": {
+        "stable": null,
+        "beta": {
+            "version": "0.1.912b",
+            "flashPlan": [
+                {
+                    "offset": "0x0",
+                    "sizeBytes": 15104,
+                    "sha256": "2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363",
+                    "assetName": "bootloader.bin",
+                    "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/bootloader.bin"
+                },
+                {
+                    "offset": "0x8000",
+                    "sizeBytes": 3072,
+                    "sha256": "d66746c0bc89f78e930d683fc83e5b2b7d8f37c5d63128d3b2c5e4788807bc3c",
+                    "assetName": "partitions.bin",
+                    "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/partitions.bin"
+                },
+                {
+                    "offset": "0x2E000",
+                    "sizeBytes": 8192,
+                    "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+                    "assetName": "boot_app0.bin",
+                    "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/boot_app0.bin"
+                },
+                {
+                    "offset": "0x30000",
+                    "sizeBytes": 3625888,
+                    "sha256": "e64488d02816d0e118c68b7e6fb5fdbf22ae12f0c5303c1de6fc3a2b1c6bfa1a",
+                    "assetName": "firmware-0.1.912b.bin",
+                    "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/firmware-0.1.912b.bin"
+                },
+                {
+                    "offset": "0xC90000",
+                    "sizeBytes": 3538944,
+                    "sha256": "6cab9f4fa7a78914ccb7568fd33fb51259ae940f93a4bb31b74499018fd6b0e4",
+                    "assetName": "spiffs.bin",
+                    "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/spiffs.bin"
+                }
+            ],
+            "webBundle": {
+                "web-index.html": {
+                    "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/web-index.html",
+                    "sha256": "b4a29958a8da005e77d82f8c3c83abfb13958dcfad17c8fbd6c471818822492a",
+                    "sizeBytes": 2052
+                },
+                "web-styles.css": {
+                    "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/web-styles.css",
+                    "sha256": "f63f3bd205295c02fa1a0c572d553dacfeae07b73c02c0ea65b1521877addba9",
+                    "sizeBytes": 52416
+                },
+                "web-app.js": {
+                    "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/web-app.js",
+                    "sha256": "4d222fef0636ee12847943e4d4ece0a25fe1011a8eca27bc7927f7d463832abe",
+                    "sizeBytes": 50943
+                },
+                "web-qr.js.gz": {
+                    "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/web-qr.js.gz",
+                    "sha256": "5e9b88d29f1c6379fa9b20ab9e6661657175443a7c9705db7eca35c2c074f710",
+                    "sizeBytes": 57393
+                }
+            },
+            "assetName": "firmware-0.1.912b.bin",
+            "releaseName": "Fire Tester 0.1.912b",
+            "downloadUrl": "https://github.com/Vihten/TIRAS_Fire_Tester_Updates/releases/download/v0.1.912b/firmware-0.1.912b.bin",
+            "sizeBytes": 3625888,
+            "tag": "v0.1.912b",
+            "sha256": "e64488d02816d0e118c68b7e6fb5fdbf22ae12f0c5303c1de6fc3a2b1c6bfa1a"
+        }
+    },
+    "schema": 3
+}

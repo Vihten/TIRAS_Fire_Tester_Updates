@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#05080b">
+  <title>Fire Tester</title>
+  <!-- Load the application independently from the stylesheet. A captive
+       browser may abort or satisfy either asset from its own cache; tying the
+       script start to a CSS load event made the page remain on "Loading". -->
+  <link rel="stylesheet" href="/styles.css?v=14">
+  <!-- Keep the decoder on the device and load it before the portal app.  It
+       avoids a second network round trip at the exact moment Android returns
+       from its gallery picker. -->
+  <script defer src="/qr.js?v=17"></script>
+  <script defer src="/app.js?v=21"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><strong>TIRAS</strong><span>SERVICE</span></div>
+      <div class="device-meta">FIRE TESTER <span aria-hidden="true">·</span> <span id="version">—</span></div>
+    </header>
+
+    <section class="hero" aria-labelledby="title">
+      <h1 id="title">Fire Tester</h1>
+      <p id="lead"></p>
+    </section>
+
+    <section class="workspace" aria-labelledby="section-label">
+      <h2 id="section-label"></h2>
+      <div id="content" aria-live="polite">
+        <div class="loading"><span>Loading</span><span class="loading-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="drag-overlay" id="drag-overlay" aria-hidden="true">
+    <div class="drag-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="drag-message">
+      <span class="drag-icon" aria-hidden="true"></span>
+      <strong id="drag-title">Відпустіть BIN-файл</strong>
+      <span id="drag-subtitle">Fire Tester перевірить файл перед встановленням</span>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
